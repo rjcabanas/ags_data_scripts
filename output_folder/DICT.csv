@@ -1,0 +1,10 @@
+HEADING,DICT_TYPE,DICT_GRP,DICT_HDNG,DICT_STAT,DICT_DTYP,DICT_DESC,DICT_UNIT,DICT_EXMP,DICT_PGRP,DICT_REM,FILE_FSET
+UNIT,,,,,,,,,,,
+TYPE,PA,X,X,PA,PT,X,PU,X,X,X,X
+DATA,HEADING,LOCA,LOCA_CHKG,OTHER,X,The person who checked the data for this Location,,,,,
+DATA,HEADING,LOCA,LOCA_APPG,OTHER,X,The person who approved the data for this Location,,,,,
+DATA,HEADING,LOCA,LOCA_ORCO,OTHER,X,Archive Data - Originating Company,,,,,
+DATA,HEADING,LOCA,LOCA_ORJO,OTHER,X,Archive Data - Original Job Reference,,,,,
+DATA,HEADING,LOCA,LOCA_ORID,OTHER,X,Archive Data - Original Hole ID,,,,,
+DATA,HEADING,CMPG,CMPG_SIZ1,OTHER,3DP,First Sieve Size used for retention,,,,,
+DATA,HEADING,CMPG,CMPG_SIZ2,OTHER,3DP,Second Sieve Size used for retention,,,,,
